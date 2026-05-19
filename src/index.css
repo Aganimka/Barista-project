@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coffee-dark: #2c1810;
+  --color-coffee-medium: #432818;
+  --color-coffee-light: #f5f5dc;
+}
+
+@layer base {
+  body {
+    @apply bg-stone-50 text-stone-900 antialiased selection:bg-orange-100;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+  
+  .coffee-gradient {
+    background: linear-gradient(135deg, #2c1810 0%, #432818 100%);
+  }
+}
+
+/* Custom scrollbar for better look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-stone-200 rounded-full hover:bg-stone-300 transition-colors;
+}
