@@ -38,7 +38,7 @@ const App: React.FC = () => {
         {activeTab === 'recipes' && (
           <div className="space-y-8">
             <section className="relative h-48 rounded-3xl overflow-hidden mb-8 shadow-xl shadow-stone-200">
-              <img src={`${import.meta.env.BASE_URL}coffee-hero.jpg`} alt="Coffee Brewing" className="w-full h-full object-cover" />
+              <img src={new URL('/coffee-hero.jpg', import.meta.url).href} alt="Coffee Brewing" className="w-full h-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute bottom-6 left-6 text-white">
                 <h2 className="text-3xl font-bold mb-1 tracking-tight">Доброе утро!</h2>
