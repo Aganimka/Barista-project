@@ -17,6 +17,8 @@ export interface Recipe {
   steps: Step[];
 }
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const recipes: Recipe[] = [
   {
     id: 'v60-classic',
@@ -27,7 +29,7 @@ export const recipes: Recipe[] = [
     defaultCoffee: 20,
     temp: 92,
     grind: 'Средне-грубый',
-    image: '/v60.jpg',
+    image: `${BASE_URL}v60.jpg`,
     steps: [
       { time: 0, action: 'Первое вливание', description: 'Влейте 60г воды для цветения.' },
       { time: 45, action: 'Второе вливание', description: 'Влейте еще 60г воды.' },
@@ -45,7 +47,7 @@ export const recipes: Recipe[] = [
     defaultCoffee: 15,
     temp: 85,
     grind: 'Средне-мелкий',
-    image: '/aeropress.jpg',
+    image: `${BASE_URL}aeropress.jpg`,
     steps: [
       { time: 0, action: 'Предсмачивание', description: 'Влейте 30г воды и перемешайте.' },
       { time: 30, action: 'Основное вливание', description: 'Долейте до 210г.' },
@@ -62,7 +64,7 @@ export const recipes: Recipe[] = [
     defaultCoffee: 30,
     temp: 94,
     grind: 'Грубый',
-    image: '/chemex.jpg',
+    image: `${BASE_URL}chemex.jpg`,
     steps: [
       { time: 0, action: 'Цветение', description: 'Влейте 60г воды и перемешайте.' },
       { time: 45, action: 'Первое вливание', description: 'Медленно влейте до 250г.' },
